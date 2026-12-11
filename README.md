@@ -12,7 +12,6 @@
 
 ## 🌟 About Me
 
-- 🔭 **Currently building:** [RemitX](https://github.com/Northgate-Systems/RemitX), a cross-border remittance routing protocol on Stellar. It uses DEX liquidity, SEP-24 anchors, and real-time exchange-rate tracking to find the most cost-effective transfer route.
 - 🌱 **Learning:** Rust, Soroban, and Solidity for smart contract development.
 - 👯 **Open to:** Full-stack apps, SaaS products, fintech, blockchain infrastructure, and open-source collaboration.
 - ⚡ **Fun fact:** I like owning a product end to end, from the UI down to the database.
@@ -59,13 +58,6 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-## 🚀 Featured Projects
-
-| Project | Description | Stack | Link |
-|---------|-------------|-------|------|
-| **RemitX** | Cross-border remittance routing protocol on Stellar. Finds cost-effective transfer routes using DEX liquidity, SEP-24 anchors, and live exchange-rate tracking. | Stellar, TypeScript | [View →](https://github.com/Northgate-Systems/RemitX) |
-| **MarketForge** | Full-featured marketplace platform with Paystack payments, Cloudinary media management, and JWT authentication. | Next.js, Node.js, Express, MongoDB | [View →](https://github.com/Codex723/MarketForge) |
 
 ## 📊 GitHub Stats
 

@@ -1,6 +1,8 @@
 # Kelvin Tony Bidi
 
-**Full-Stack Software Developer | TypeScript, Next.js, React, Node.js, PostgreSQL**
+Frontend Developer | React, Next.js, TypeScript | Interactive Web Applications
+
+I also build APIs with Node.js and PostgreSQL when a product needs them.
 
 Abuja, Nigeria · Open to remote software developer roles
 
